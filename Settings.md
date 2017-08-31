@@ -1,0 +1,3 @@
+Zakładka umożliwia Użytkownikowi uzupełnienie swoich danych takich jak: grupa krwi, alergie oraz numer osoby kontaktowej . Dzięki tym informacjom, kiedy właściciel aplikacji zostanie poszkodowany, osoby postronne będą mogły pozyskać niezbędne informacje o użytkowniku w razie koniecznej interwencji medycznej, jak i również będą mogły poinformować bliskich o zaistniałych wydarzeniach.
+
+![](https://zapodaj.net/images/1d37ab2ad0d6c.png)
